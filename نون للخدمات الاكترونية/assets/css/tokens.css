@@ -1,0 +1,114 @@
+/* ============================================================
+   NOON — Design tokens
+   Palette: Deep Indigo / Electric Violet / Sky / Lavender /
+            Violet White / Muted Indigo
+   ============================================================ */
+:root {
+  color-scheme: light;
+
+  /* Brand palette */
+  --c-indigo: #15103f;
+  --c-violet: #6c2bff;
+  --c-sky: #3ccbff;
+  --c-lavender: #c9b8ff;
+  --c-violet-white: #f6f2ff;
+  --c-muted: #5b5670;
+
+  /* Semantic — light */
+  --bg: #f6f2ff;
+  --bg-2: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f1ebff;
+  --surface-3: #e7ddff;
+  --heading: #15103f;
+  --text: #15103f;
+  --text-2: #5b5670;
+  --border: rgba(21, 16, 63, 0.12);
+  --border-2: rgba(21, 16, 63, 0.22);
+  --accent: #6c2bff;
+  --accent-2: #5a1fe0;
+  --accent-text: #6c2bff;
+  --accent-soft: rgba(108, 43, 255, 0.08);
+  --accent-soft-2: rgba(108, 43, 255, 0.16);
+  --sky: #3ccbff;
+  --sky-soft: rgba(60, 203, 255, 0.16);
+  --lavender: #c9b8ff;
+  --lavender-soft: rgba(201, 184, 255, 0.38);
+  --link: #6c2bff;
+  --on-accent: #ffffff;
+  --header-bg: rgba(246, 242, 255, 0.82);
+  --brand-a: #15103f;
+  --brand-b: #6c2bff;
+  --wa-bg: #15103f;
+  --wa-fg: #ffffff;
+
+  --shadow-1: 0 1px 2px rgba(21, 16, 63, 0.05), 0 10px 24px -14px rgba(21, 16, 63, 0.25);
+  --shadow-2: 0 24px 60px -30px rgba(21, 16, 63, 0.45);
+  --glow: 0 16px 34px -18px rgba(108, 43, 255, 0.6);
+  --ring: 0 0 0 3px rgba(108, 43, 255, 0.35);
+
+  /* Shape & layout */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --container: 1180px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-y: clamp(56px, 8vw, 104px);
+  --header-h: 76px;
+
+  /* Type */
+  --font-ar: "IBM Plex Sans Arabic", "Tajawal", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-en: "Space Grotesk", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font: var(--font-ar);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 0.25s;
+}
+
+[data-lang="en"] {
+  --font: var(--font-en);
+}
+
+/* Semantic — dark */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0a0722;
+  --bg-2: #100b30;
+  --surface: #15103f;
+  --surface-2: #1b1550;
+  --surface-3: #241c63;
+  --heading: #f6f2ff;
+  --text: #f6f2ff;
+  --text-2: #beb2e8;
+  --border: rgba(201, 184, 255, 0.16);
+  --border-2: rgba(201, 184, 255, 0.3);
+  --accent: #6c2bff;
+  --accent-2: #8b5cff;
+  --accent-text: #b7a3ff;
+  --accent-soft: rgba(108, 43, 255, 0.2);
+  --accent-soft-2: rgba(108, 43, 255, 0.3);
+  --sky: #5fd7ff;
+  --sky-soft: rgba(60, 203, 255, 0.14);
+  --lavender: #c9b8ff;
+  --lavender-soft: rgba(201, 184, 255, 0.14);
+  --link: #b7a3ff;
+  --header-bg: rgba(10, 7, 34, 0.86);
+  --brand-a: #f6f2ff;
+  --brand-b: #b7a3ff;
+  --wa-bg: #1c1650;
+  --wa-fg: #ffffff;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35), 0 14px 30px -18px rgba(0, 0, 0, 0.7);
+  --shadow-2: 0 30px 70px -30px rgba(0, 0, 0, 0.8);
+  --glow: 0 16px 38px -18px rgba(108, 43, 255, 0.65);
+  --ring: 0 0 0 3px rgba(139, 92, 255, 0.55);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-h: 68px;
+  }
+}
